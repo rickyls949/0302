@@ -1,0 +1,1298 @@
+/*==================================================
+            PROJECT JAANNNNNUUUUUUU
+            STYLE.CSS
+            PART 1
+==================================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#06040d;
+
+    color:white;
+
+    overflow-x:hidden;
+
+}
+
+/*=========================
+        SCROLLBAR
+=========================*/
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#0b0718;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#9b5cff;
+
+    border-radius:999px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#c48dff;
+
+}
+
+/*=========================
+        BACKGROUND
+=========================*/
+
+#background{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:-100;
+
+    overflow:hidden;
+
+    background:
+
+    radial-gradient(circle at top,
+
+    #29144d,
+
+    #130b28 45%,
+
+    #06040d 100%);
+
+}
+
+#gradient{
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+    radial-gradient(circle at center,
+
+    rgba(180,120,255,.08),
+
+    transparent 70%);
+
+}
+
+.moon{
+
+    position:absolute;
+
+    width:170px;
+
+    height:170px;
+
+    border-radius:50%;
+
+    top:70px;
+
+    right:8%;
+
+    background:
+
+    radial-gradient(circle,
+
+    #ffffff,
+
+    #ece8ff,
+
+    #d4c8ff);
+
+    box-shadow:
+
+    0 0 50px rgba(255,255,255,.35),
+
+    0 0 120px rgba(180,120,255,.25);
+
+    animation:
+
+    moonFloat 8s ease-in-out infinite;
+
+}
+
+#stars,
+
+#clouds,
+
+#petals,
+
+#fireflies,
+
+#snow{
+
+    position:absolute;
+
+    inset:0;
+
+    overflow:hidden;
+
+}
+
+/*=========================
+        LOADER
+=========================*/
+
+#loader{
+
+    position:fixed;
+
+    inset:0;
+
+    background:#06040d;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:99999;
+
+    transition:1s;
+
+}
+
+.loader-box{
+
+    width:min(90%,420px);
+
+    text-align:center;
+
+}
+
+.loader-box h1{
+
+    font-size:54px;
+
+    color:#efdbff;
+
+    font-family:"Great Vibes",cursive;
+
+    margin-bottom:10px;
+
+}
+
+.loader-box p{
+
+    color:#d9d9d9;
+
+}
+
+.loaderBar{
+
+    width:100%;
+
+    height:8px;
+
+    margin-top:30px;
+
+    border-radius:999px;
+
+    background:rgba(255,255,255,.08);
+
+    overflow:hidden;
+
+}
+
+.loaderFill{
+
+    width:0%;
+
+    height:100%;
+
+    background:
+
+    linear-gradient(90deg,
+
+    #8b5cf6,
+
+    #ff7cc8);
+
+}
+
+.moon-loader{
+
+    width:80px;
+
+    height:80px;
+
+    margin:auto;
+
+    margin-bottom:25px;
+
+    border-radius:50%;
+
+    background:white;
+
+    box-shadow:
+
+    0 0 25px white,
+
+    0 0 60px rgba(170,120,255,.4);
+
+}
+
+/*=========================
+        MUSIC BUTTON
+=========================*/
+
+#musicButton{
+
+    position:fixed;
+
+    bottom:20px;
+
+    right:20px;
+
+    width:60px;
+
+    height:60px;
+
+    border:none;
+
+    border-radius:50%;
+
+    font-size:24px;
+
+    cursor:pointer;
+
+    color:white;
+
+    background:
+
+    linear-gradient(135deg,
+
+    #8b5cf6,
+
+    #ff7ec9);
+
+    box-shadow:
+
+    0 10px 30px rgba(150,90,255,.45);
+
+    z-index:1000;
+
+    transition:.35s;
+
+}
+
+#musicButton:hover{
+
+    transform:
+
+    scale(1.08);
+
+}
+
+/*=========================
+        HERO
+=========================*/
+
+#hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    position:relative;
+
+    text-align:center;
+
+    padding:40px 20px;
+
+}
+
+.heroOverlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+    linear-gradient(
+
+    transparent,
+
+    rgba(0,0,0,.25));
+
+}
+
+.heroContent{
+
+    position:relative;
+
+    z-index:5;
+
+    width:100%;
+
+    max-width:720px;
+
+}
+
+.heroImageBox{
+
+    position:relative;
+
+    width:290px;
+
+    height:290px;
+
+    margin:auto;
+
+}
+
+.heroGlow{
+
+    position:absolute;
+
+    inset:-30px;
+
+    border-radius:50%;
+
+    background:
+
+    radial-gradient(circle,
+
+    rgba(180,120,255,.35),
+
+    transparent);
+
+    filter:blur(30px);
+
+}
+
+.heroRing{
+
+    position:absolute;
+
+    inset:-8px;
+
+    border:2px solid rgba(215,170,255,.4);
+
+    border-radius:50%;
+
+    animation:
+
+    rotateRing 18s linear infinite;
+
+}
+
+.heroImage{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    border:4px solid rgba(255,255,255,.12);
+
+}
+
+.heroContent h2{
+
+    margin-top:45px;
+
+    color:#f4d5ff;
+
+    font-size:28px;
+
+}
+
+.heroContent h1{
+
+    font-size:62px;
+
+    margin-top:15px;
+
+    color:white;
+
+    font-family:"Great Vibes",cursive;
+
+}
+
+.heroContent p{
+
+    margin:35px auto;
+
+    max-width:650px;
+
+    line-height:2.2;
+
+    font-size:18px;
+
+    color:#ececec;
+
+}
+
+#startJourney{
+
+    padding:18px 42px;
+
+    border:none;
+
+    border-radius:999px;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+    color:white;
+
+    background:
+
+    linear-gradient(
+
+    135deg,
+
+    #8b5cf6,
+
+    #ff7bc8);
+
+    box-shadow:
+
+    0 15px 35px rgba(140,90,255,.35);
+
+    transition:.35s;
+
+}
+
+#startJourney:hover{
+
+    transform:
+
+    translateY(-4px);
+
+}
+
+.scrollDown{
+
+    position:absolute;
+
+    bottom:30px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    font-size:35px;
+
+    animation:bounce 2s infinite;
+
+}
+/*==================================================
+            STYLE.CSS
+            PART 2
+            STORY • GALLERY • REASONS
+==================================================*/
+
+section{
+
+    width:100%;
+
+    padding:110px 20px;
+
+}
+
+.sectionTitle{
+
+    text-align:center;
+
+    font-size:54px;
+
+    font-family:"Great Vibes",cursive;
+
+    color:#f2d7ff;
+
+    margin-bottom:60px;
+
+    text-shadow:0 0 20px rgba(180,120,255,.4);
+
+}
+
+/*==========================================
+                STORY
+==========================================*/
+
+#story{
+
+    position:relative;
+
+}
+
+.book{
+
+    width:100%;
+
+    max-width:850px;
+
+    margin:auto;
+
+    perspective:2000px;
+
+}
+
+.page{
+
+    display:none;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:35px;
+
+    padding:50px;
+
+    box-shadow:
+
+    0 25px 70px rgba(0,0,0,.35);
+
+    animation:pageOpen .8s;
+
+}
+
+.page.active{
+
+    display:block;
+
+}
+
+.chapter{
+
+    display:inline-block;
+
+    padding:10px 25px;
+
+    border-radius:999px;
+
+    background:rgba(168,110,255,.15);
+
+    color:#f0d2ff;
+
+    margin-bottom:25px;
+
+}
+
+.page h2{
+
+    font-size:38px;
+
+    margin-bottom:10px;
+
+}
+
+.page h3{
+
+    color:#dcb9ff;
+
+    margin-bottom:30px;
+
+}
+
+.page p{
+
+    line-height:2.2;
+
+    font-size:18px;
+
+    color:#f5f5f5;
+
+}
+
+.nextPage{
+
+    margin-top:40px;
+
+    width:100%;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:999px;
+
+    cursor:pointer;
+
+    color:white;
+
+    font-size:17px;
+
+    background:
+
+    linear-gradient(135deg,#8b5cf6,#ff78c9);
+
+    transition:.35s;
+
+}
+
+.nextPage:hover{
+
+    transform:translateY(-5px);
+
+}
+
+/*==========================================
+                GALLERY
+==========================================*/
+
+.gallery{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+
+}
+
+.photo{
+
+    overflow:hidden;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    transition:.4s;
+
+    box-shadow:
+
+    0 20px 40px rgba(0,0,0,.3);
+
+}
+
+.photo:hover{
+
+    transform:
+
+    translateY(-12px)
+    scale(1.03);
+
+}
+
+.photo img{
+
+    width:100%;
+
+    height:420px;
+
+    object-fit:cover;
+
+    display:block;
+
+}
+
+/*==========================================
+            REASONS
+==========================================*/
+
+#reasonCard{
+
+    width:100%;
+
+    max-width:700px;
+
+    margin:auto;
+
+    padding:50px;
+
+    border-radius:35px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    text-align:center;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    box-shadow:
+
+    0 25px 60px rgba(0,0,0,.35);
+
+}
+
+#reasonCard h3{
+
+    font-size:34px;
+
+    color:#f0d5ff;
+
+}
+
+#reasonText{
+
+    margin-top:30px;
+
+    font-size:22px;
+
+    line-height:2;
+
+    min-height:120px;
+
+}
+
+#nextReason{
+
+    margin-top:35px;
+
+    padding:16px 40px;
+
+    border:none;
+
+    border-radius:999px;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+    color:white;
+
+    background:
+
+    linear-gradient(135deg,#8b5cf6,#ff7cc8);
+
+    transition:.35s;
+
+}
+
+#nextReason:hover{
+
+    transform:translateY(-5px);
+
+}
+
+/*==========================================
+            ANIMATIONS
+==========================================*/
+
+@keyframes pageOpen{
+
+    from{
+
+        opacity:0;
+
+        transform:
+
+        rotateY(15deg)
+        translateY(35px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+
+        rotateY(0deg)
+        translateY(0);
+
+    }
+
+}
+
+@keyframes rotateRing{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+@keyframes moonFloat{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes bounce{
+
+    0%{
+
+        transform:translate(-50%,0);
+
+    }
+
+    50%{
+
+        transform:translate(-50%,-10px);
+
+    }
+
+    100%{
+
+        transform:translate(-50%,0);
+
+    }
+
+}
+/*==================================================
+            STYLE.CSS
+            PART 3
+            LETTER • TULIPS • TIMER • ENDING
+==================================================*/
+
+/*==========================================
+                LETTER
+==========================================*/
+
+#letter{
+
+    text-align:center;
+
+}
+
+.envelope{
+
+    width:220px;
+
+    height:150px;
+
+    margin:50px auto;
+
+    cursor:pointer;
+
+    position:relative;
+
+    transition:.4s;
+
+}
+
+.envelope:hover{
+
+    transform:scale(1.05);
+
+}
+
+.envelopeFront{
+
+    width:100%;
+
+    height:100%;
+
+    border-radius:20px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(135deg,#8b5cf6,#ff7bc8);
+
+    box-shadow:
+
+    0 20px 45px rgba(140,90,255,.35);
+
+}
+
+.envelopeFront p{
+
+    margin-top:12px;
+
+    font-size:16px;
+
+}
+
+#letterPaper{
+
+    display:none;
+
+    width:100%;
+
+    max-width:850px;
+
+    margin:40px auto;
+
+    padding:50px;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    line-height:2.2;
+
+    font-size:18px;
+
+    text-align:left;
+
+}
+
+#letterPaper h2{
+
+    margin-bottom:30px;
+
+    text-align:center;
+
+    font-family:"Great Vibes",cursive;
+
+    color:#f2d6ff;
+
+    font-size:50px;
+
+}
+
+/*==========================================
+                TULIPS
+==========================================*/
+
+#tulips{
+
+    text-align:center;
+
+}
+
+#tulips p{
+
+    max-width:700px;
+
+    margin:auto;
+
+    line-height:2;
+
+    font-size:18px;
+
+}
+
+#tulipCounter{
+
+    margin-top:45px;
+
+    display:inline-block;
+
+    padding:18px 40px;
+
+    border-radius:999px;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    font-size:20px;
+
+    color:#ffd6f6;
+
+}
+
+/*==========================================
+                TIMER
+==========================================*/
+
+.timerGrid{
+
+    display:grid;
+
+    grid-template-columns:
+
+    repeat(4,1fr);
+
+    gap:25px;
+
+    max-width:900px;
+
+    margin:60px auto;
+
+}
+
+.timeBox{
+
+    padding:35px;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    text-align:center;
+
+}
+
+.timeBox h1{
+
+    font-size:60px;
+
+    color:#ffd7ff;
+
+}
+
+.timeBox p{
+
+    margin-top:10px;
+
+    color:#dddddd;
+
+}
+
+/*==========================================
+                ENDING
+==========================================*/
+
+#ending{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+}
+
+.endingContent{
+
+    max-width:850px;
+
+}
+
+.endingContent h1{
+
+    font-family:"Great Vibes",cursive;
+
+    font-size:70px;
+
+    color:#f5dbff;
+
+}
+
+.endingContent h2{
+
+    margin-top:25px;
+
+    font-size:45px;
+
+    color:#ffffff;
+
+}
+
+.endingContent p{
+
+    margin-top:40px;
+
+    line-height:2.3;
+
+    font-size:20px;
+
+    color:#ececec;
+
+}
+
+/*==========================================
+            MOBILE
+==========================================*/
+
+@media(max-width:900px){
+
+.heroImageBox{
+
+width:230px;
+
+height:230px;
+
+}
+
+.heroContent h1{
+
+font-size:48px;
+
+}
+
+.heroContent h2{
+
+font-size:22px;
+
+}
+
+.sectionTitle{
+
+font-size:42px;
+
+}
+
+.page{
+
+padding:30px;
+
+}
+
+.page h2{
+
+font-size:28px;
+
+}
+
+.page p{
+
+font-size:16px;
+
+}
+
+.timerGrid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.timeBox h1{
+
+font-size:42px;
+
+}
+
+#letterPaper{
+
+padding:30px;
+
+font-size:16px;
+
+}
+
+.gallery{
+
+grid-template-columns:1fr;
+
+}
+
+.photo img{
+
+height:360px;
+
+}
+
+.endingContent h1{
+
+font-size:52px;
+
+}
+
+.endingContent h2{
+
+font-size:32px;
+
+}
+
+.endingContent p{
+
+font-size:17px;
+
+}
+
+}
+
+/*==========================================
+            SMALL MOBILE
+==========================================*/
+
+@media(max-width:500px){
+
+.timerGrid{
+
+grid-template-columns:1fr;
+
+}
+
+.heroContent p{
+
+font-size:16px;
+
+line-height:2;
+
+}
+
+#startJourney{
+
+width:100%;
+
+}
+
+.nextPage{
+
+width:100%;
+
+}
+
+#nextReason{
+
+width:100%;
+
+}
+
+}
